@@ -1,7 +1,5 @@
 print("A.T.M")
 print("Hamza...Bank")
-print("Hamza...Bank")
-print("Hamza...Bank")
 print("="*50)
 print("        WELCOME TO HAMZA BANK")
 print("="*50)
